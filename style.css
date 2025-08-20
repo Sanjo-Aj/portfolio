@@ -43,3 +43,52 @@ transition: transform 0.8s ease-in-out;
     background-color: var(--secondary-color);
     box-shadow: 5px 4px 25px white;
 }
+.about1{
+    border: black 1px solid;
+    width: 45%;
+    height: 370px;
+    border-radius: 25px;
+     background-color: var(--card-bg);
+    transition: transform 1s ease-in;
+    margin-top: 50px;
+    
+}
+p{
+    color: white;
+}
+.about1:hover:hover{
+    transform: translateY(-6px);
+    box-shadow: black ;
+    
+}
+.skill{
+    margin-top: 300px;
+  
+}
+.card{
+    background-color: var(--card-bg);
+    color: white;
+}
+
+.cardmain{
+    display: flex;
+    justify-content:space-evenly;
+    background-color: var(--dark-bg);
+
+}
+.icon{
+    margin-left: 40%;
+    padding-top: 30px;
+   
+    
+}
+.card:hover{
+   box-shadow: 3px 3px 10px rgba(211, 211, 211, 0.176);
+    transition: all 0.3s ease;
+    transform: translateY(-6px) 
+}
+.progress{
+    background-color:grey;
+    height: 5px;
+   
+}
