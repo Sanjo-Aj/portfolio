@@ -10,7 +10,7 @@
             --gradient-2: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
 }
 body{
-    height: 100vh;
+    height: 800px;
     background-color: var(--dark-bg);
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -65,9 +65,11 @@ p{
     margin-top: 300px;
   
 }
-.card{
+.skill-card{
     background-color: var(--card-bg);
     color: white;
+    height: 300px;
+    border-radius: 15px;
 }
 
 .cardmain{
@@ -82,13 +84,78 @@ p{
    
     
 }
-.card:hover{
+.skill-card:hover{
    box-shadow: 3px 3px 10px rgba(211, 211, 211, 0.176);
     transition: all 0.3s ease;
     transform: translateY(-6px) 
 }
 .progress{
     background-color:grey;
-    height: 5px;
+    height: 6px;
    
+}
+.card-4{
+    height: 470px;
+    border-radius: 15px;
+    background-color: #1e293b;
+    color: white;
+  
+   
+    
+}
+.card-4:hover{
+    box-shadow: 10px 10px 40px black;
+}
+.feaut-icon{
+    height: 200px;
+      background-color:var(--accent-color) ;
+     
+    
+      
+}
+.btn1{
+    width: 70px;
+ height: 30px;
+ border-radius: 15px;
+ background-color: #94a3b8;
+ color: var(--primary-color);
+ display: flex;
+ justify-content: center;
+}
+.btn3{
+   width: 90px;
+ height: 30px;
+ border-radius: 15px;
+ background-color: #94a3b8;
+ color: var(--primary-color);
+ display: flex;
+ justify-content: center; 
+}
+.Contact{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footer{
+    padding: 10px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 3%;
+    background-color: var(--card-bg);
+}
+
+.logo:hover{
+    box-shadow: 3px 3px 10px rgba(211, 211, 211, 0.176);
+    transition: all 0.3s ease;
+    transform: scale(1.05); 
+}
+.txt{
+    color: var(--text-secondary);
+}
+
+.cardd{
+        background-color: var(--card-bg);
+
 }
